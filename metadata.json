@@ -1,0 +1,5 @@
+{
+  "name": "Weighbridge Pro",
+  "description": "A comprehensive weighbridge management system to track vehicle weights, manage records, and generate printable receipts. Features include live search, daily reporting, and a dashboard for quick insights.",
+  "requestFramePermissions": []
+}
